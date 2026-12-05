@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aasif Ahmed – Risk &amp; Compliance Professional | Web Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef0f6; --card:#ffffff; --ink:#171a33; --muted:#5a6080; --line:#d5d9e8;
+  --accent:#2f4bff; --on-accent:#fff;
+  --head:'Bricolage Grotesque','Trebuchet MS',sans-serif; --body:'Figtree',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#10122a;--card:#191c3b;--ink:#eceefb;--muted:#a3a8cc;--line:#2c3060;--accent:#7d92ff;--on-accent:#10122a}
+}
+:root[data-theme="dark"]{--bg:#10122a;--card:#191c3b;--ink:#eceefb;--muted:#a3a8cc;--line:#2c3060;--accent:#7d92ff;--on-accent:#10122a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 var(--body);transition:background .4s}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;padding-inline:clamp(1rem,4vw,3rem)}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding:.6rem clamp(1rem,4vw,3rem)}
+.logo{font:800 1.15rem var(--head);text-decoration:none}
+nav{display:flex;gap:1.2rem;align-items:center}
+nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--accent)}
+#theme{background:none;border:1px solid var(--line);color:var(--ink);width:2.2rem;height:2.2rem;border-radius:50%;cursor:pointer;font-size:1rem}
+
+/* hero */
+.hero{padding:clamp(1.5rem,4vw,3rem) 0 1.5rem;position:relative;overflow:hidden}
+.hero h1{font:800 clamp(2.6rem,8vw,5.8rem)/.98 var(--head);letter-spacing:-.03em;max-width:none}
+.hero h1 span{display:block;color:var(--accent);transition:color .4s}
+.hero p.lead{max-width:60ch;margin:1rem 0 0;color:var(--muted);font-size:1.15rem}
+section{padding:1.25rem 0}
+h2{font:800 clamp(1.8rem,4vw,2.6rem)/1.1 var(--head);letter-spacing:-.02em;margin-bottom:.6rem}
+.sub{color:var(--muted);max-width:60ch;margin-bottom:1rem}
+
+/* work */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.chips button{background:none;border:1px solid var(--line);color:var(--ink);font:600 .9rem var(--body);padding:.4rem 1rem;border-radius:99px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.4rem;display:flex;flex-direction:column;gap:.7rem;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.card .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem}
+.card h3{font:800 1.25rem var(--head)}
+.card p{color:var(--muted);font-size:.97rem;flex:1}
+.tag{font-size:.78rem;font-weight:600;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent);padding:.15rem .65rem;border-radius:99px;white-space:nowrap}
+.card a{font-weight:600;color:var(--accent);text-decoration:none}
+.card a:hover{text-decoration:underline}
+
+/* about */
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:2rem}
+@media(max-width:800px){.about{grid-template-columns:1fr;gap:2rem}}
+.about p+p{margin-top:1rem}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem}
+.fact b{display:block;font:800 1.9rem var(--head);color:var(--accent)}
+.fact span{font-size:.88rem;color:var(--muted)}
+.list{list-style:none;padding:0;display:grid;gap:.5rem}
+.list li{padding-left:1.4rem;position:relative;font-size:.97rem}
+.list li::before{content:"";position:absolute;left:0;top:.6em;width:.6rem;height:.6rem;border-radius:2px;background:var(--accent)}
+h4{font:800 1.05rem var(--head);margin:1.4rem 0 .6rem}
+
+/* contact */
+.contact{background:var(--ink);color:var(--bg);border-radius:28px;padding:clamp(1.5rem,3vw,2.5rem);text-align:center}
+.contact p{max-width:40ch;margin:.8rem auto 1.6rem;opacity:.8}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);font-weight:600;text-decoration:none;padding:.8rem 1.8rem;border-radius:99px}
+footer{padding:1rem 0 1.5rem;text-align:center;color:var(--muted);font-size:.9rem}
+.reveal{opacity:0;transform:translateY(14px);transition:.6s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top">Aasif Ahmed</a>
+  <nav>
+    <a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <button id="theme" aria-label="Toggle light and dark theme">◐</button>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <h1>I design websites<span id="heroWord">people enjoy.</span></h1>
+  <p class="lead" id="lead">Web designer and storybook author from Chennai, Tamil Nadu. I build clean, responsive sites, from author pages to games and business templates.</p>
+</div></div>
+
+<section id="work"><div class="wrap">
+  <h2 class="reveal">Selected work</h2>
+  <p class="sub reveal">Websites, templates and tools I have designed and built.</p>
+  <div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <div class="reveal">
+    <h2>About me</h2>
+    <p>I am a Risk &amp; Compliance professional with 8+ years at Amazon, where I now work as a Risk Management Coordinator in Chennai. I started as a Process Associate at HPE and moved up to Senior Process Associate before taking on my current role in June 2024.</p>
+    <p>Outside work I build websites and write illustrated storybooks for kids aged 5 to 17. Careful review at work and playful design at home feed each other: both are about getting the details right for the person on the other side.</p>
+    <h4>Languages</h4>
+    <p>English, Tamil, Urdu</p>
+  </div>
+  <div class="reveal">
+    <div class="facts">
+      <div class="fact"><b data-count="8" data-suffix="+">0</b><span>years at Amazon</span></div>
+      <div class="fact"><b data-count="97" data-suffix="%">0</b><span>decision accuracy</span></div>
+      <div class="fact"><b data-count="10000" data-suffix="+">0</b><span>reviews each month</span></div>
+      <div class="fact"><b data-count="22">0</b><span>performance awards</span></div>
+    </div>
+    <h4>Certifications</h4>
+    <ul class="list">
+      <li>Project Management Foundation: Risk (PMI)</li>
+      <li>Change Management for Projects (PMI)</li>
+      <li>Six Sigma: Green Belt</li>
+    </ul>
+    <h4>Education</h4>
+    <ul class="list"><li>BCA graduate</li></ul>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact reveal">
+    <h2>Let’s work together</h2>
+    <p>Need a website, a template or a second pair of eyes on a process? Send me a message.</p>
+    <a class="btn" href="mailto:aasifahmed497@gmail.com">Email me</a>
+  </div>
+</div></section>
+</main>
+<footer>© <span id="yr"></span> Aasif Ahmed · Chennai, Tamil Nadu</footer>
+
+<script>
+const projects=[
+ {t:"Author website",d:"Home for my illustrated kids’ storybooks, with book cards linking to Amazon.",k:"Websites",tag:"HTML · CSS",url:"https://samoliver.vercel.app"},
+ {t:"Mini games collection",d:"Ten browser games: daily word, guess the sound, memory, reaction, crossword and more.",k:"Websites",tag:"HTML · CSS · JS",url:"https://games.wrolly.in/"},
+ {t:"Wrolly-AI",d:"A simple AI chatbot created using GPT-4 for general purpose. No login required.",k:"Tools",tag:"Bootstrap 5",url:"https://wrolly.in/"},
+ {t:"Payhip Store",d:"An online store to buy websites created by me.",k:"Templates",tag:"Bootstrap 5",url:"https://payhip.com/wrolly"},
+ {t:"Gumroad Store",d:"Another online store to buy websites created by  me.",k:"Templates",tag:"Bootstrap 5",url:"https://wrolly.gumroad.com/"},
+ {t:"Word highlighter",d:"Chrome extension that highlights the words you choose on any page.",k:"Tools",tag:"Chrome extension",url:"https://chromewebstore.google.com/detail/marker-%E2%80%93-live-word-highli/cfodmiabmfhpmmgipelhhilfpmpafjlc?hl=en-US&utm_source=ext_sidebar"}
+ // {t:"Offline POS app",d:"Windows point-of-sale app for a single shop that works without internet.",k:"Tools",tag:"Tauri · SQLite",url:"#"}
+];
+const grid=document.getElementById('grid'),chips=document.getElementById('chips');
+const cats=['All',...new Set(projects.map(p=>p.k))];
+function render(f){
+  grid.innerHTML=projects.filter(p=>f==='All'||p.k===f).map(p=>
+   `<article class="card"><div class="top"><h3>${p.t}</h3><span class="tag">${p.tag}</span></div><p>${p.d}</p>${p.url!=='#'?`<a href="${p.url}" target="_blank" rel="noopener">Visit site</a>`:''}</article>`).join('');
+  [...chips.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===f));
+}
+cats.forEach(c=>{const b=document.createElement('button');b.textContent=c;b.onclick=()=>render(c);chips.appendChild(b)});
+render('All');
+
+
+// theme toggle
+const root=document.documentElement,tbtn=document.getElementById('theme');
+tbtn.onclick=()=>{
+  const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+  root.dataset.theme=dark?'light':'dark';
+};
+
+// reveal + count up
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;
+  e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(n=>{
+    const end=+n.dataset.count,suf=n.dataset.suffix||'',t0=performance.now();
+    (function step(t){const p=Math.min((t-t0)/1200,1);n.textContent=Math.round(end*p)+(p===1?suf:'');if(p<1)requestAnimationFrame(step)})(t0);
+  });
+  io.unobserve(e.target);
+}),{threshold:.2});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
